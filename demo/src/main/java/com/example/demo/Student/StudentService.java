@@ -1,5 +1,7 @@
 package com.example.demo.Student;
 
+import org.springframework.stereotype.Component;
+
 import java.time.LocalDate;
 import java.time.Month;
 import java.util.List;
@@ -11,6 +13,7 @@ import java.util.List;
  Project Name : demo
  ***/
 //this is the business logic layer of the architecture
+@Component
 public class StudentService {
     public List<Student> getStudent(){
         return List.of(
