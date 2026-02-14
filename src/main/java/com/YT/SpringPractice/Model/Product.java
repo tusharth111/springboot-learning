@@ -1,5 +1,7 @@
 package com.YT.SpringPractice.Model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
 import org.springframework.stereotype.Component;
 
 /***
@@ -8,8 +10,10 @@ import org.springframework.stereotype.Component;
  Created on:  29 1/29/2026 8:57 PM
  Project Name : SpringPractice
  ***/
-
+@Component
+@Entity
 public class Product {
+    @Id
     private int proId;
     private String proName;
     private int price;
@@ -34,11 +38,6 @@ public class Product {
     public int getProId() {
         return proId;
     }
-
-
-
-
-
     @Override
     public String toString() {
         return "Product{" +
