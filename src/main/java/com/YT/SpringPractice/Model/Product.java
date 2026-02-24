@@ -2,7 +2,6 @@ package com.YT.SpringPractice.Model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-import org.springframework.stereotype.Component;
 
 /***
  Developer Name : Tushar Thakur
@@ -10,7 +9,7 @@ import org.springframework.stereotype.Component;
  Created on:  29 1/29/2026 8:57 PM
  Project Name : SpringPractice
  ***/
-@Component
+
 @Entity
 public class Product {
     @Id
@@ -37,6 +36,18 @@ public class Product {
 
     public int getProId() {
         return proId;
+    }
+
+    public void setProId(int proId) {
+        this.proId = proId;
+    }
+
+    public void setProName(String proName) {
+        this.proName = proName;
+    }
+
+    public void setPrice(int price) {
+        this.price = price;
     }
     @Override
     public String toString() {
